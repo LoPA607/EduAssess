@@ -1,0 +1,13 @@
+{
+  "dataset": "data\\benchmark.jsonl",
+  "fixture_warning": "Synthetic teaching fixture; not evidence of real-world validity.",
+  "items": 8,
+  "single_agent_mae": 0.8,
+  "multi_agent_mae": 0.825,
+  "single_agent_rmse": 0.99,
+  "multi_agent_rmse": 0.97,
+  "multi_agent_better_on_mae": false,
+  "mean_single_latency_seconds": 0.0,
+  "mean_multi_latency_seconds": 0.007,
+  "workflow_engine": "LangGraph"
+}
